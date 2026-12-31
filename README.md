@@ -3,7 +3,7 @@
 👋 Hi there! I'm Abdelmageed Hamdi, a passionate Frontend Developer based in Cairo, Egypt. I build clean, responsive, and scalable web applications using modern technologies like **React**, **Angular**, and **TypeScript**.
 
 ##  Portfolio
-📎 [https://abdelmageed-hmi.netlify.app/](https://abdelmageed-hmi.netlify.app/)
+📎 [https://abdelmageed-hmi.netlify.app/](https://abdelmageed-hmi.netlify.app/)](https://abdelmageed-portofolio-website.vercel.app/)
 
 ##  Contact
  Email: abdelmageedhamdi@gmail.com  
